@@ -1,13 +1,12 @@
 class Solution {
 public:
 
-    void solve(vector<vector<int>>& graph, int i, vector<int>& visited,string& temp,string &s,vector<int>& indexes){
+    void solve(vector<vector<int>>& graph, int i, vector<int>& visited,vector<int>& indexes){
         visited[i]=1;
         indexes.push_back(i);
-        temp+=s[i];
-        for(auto ele:graph[i]){
+        for(auto& ele:graph[i]){
             if(!visited[ele]){
-                solve(graph,ele,visited,temp,s,indexes);
+                solve(graph,ele,visited,indexes);
             }
         }
     }
@@ -21,14 +20,14 @@ public:
             graph[v].push_back(u);
         }
         vector<int>visited(n,0);
-        string ans="";
         for(int i=0; i<n; i++){
             if(!visited[i]){
                 vector<int>indexes;
                 string temp="";
-                solve(graph,i,visited,temp,s,indexes);
-                sort(temp.begin(),temp.end());
+                solve(graph,i,visited,indexes);
                 sort(indexes.begin(),indexes.end());
+                for(auto ele:indexes)temp+=s[ele];
+                sort(temp.begin(),temp.end());
                 int cnt=0;
                 for(int j=0; j<indexes.size(); j++){
                     s[indexes[j]]=temp[cnt++];
