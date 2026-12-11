@@ -13,12 +13,9 @@ public:
         int val=mp[key];
         mp.erase(key);
         mp[v]=val;
+        nums[val]=v;
      }   
-     for(auto &it:mp){
-        int idx=it.second;
-        int val=it.first;
-        nums[idx]=val;
-     }
+     
     return nums; 
     }
 };
