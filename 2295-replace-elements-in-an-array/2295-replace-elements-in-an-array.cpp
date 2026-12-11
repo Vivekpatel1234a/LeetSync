@@ -6,7 +6,7 @@ public:
      for(int i=0; i<n; i++){
         mp[nums[i]]=i;
      }
-     for(auto it:op){
+     for(auto &it:op){
         int u=it[0];
         int v=it[1];
         int key=u;
@@ -14,7 +14,7 @@ public:
         mp.erase(key);
         mp[v]=val;
      }   
-     for(auto it:mp){
+     for(auto &it:mp){
         int idx=it.second;
         int val=it.first;
         nums[idx]=val;
