@@ -111,6 +111,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -134,6 +135,7 @@
 | [3360-stone-removal-game](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Breadth-First Search
 |  |
@@ -399,6 +401,7 @@
 | [3536-maximum-product-of-two-digits](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3536-maximum-product-of-two-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Math
 |  |
@@ -491,6 +494,7 @@
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3483-unique-3-digit-even-numbers) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3532-path-existence-queries-in-a-graph-i) |
+| [3842-toggle-light-bulbs](https://github.com/Vivekpatel1234a/LeetSync/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
