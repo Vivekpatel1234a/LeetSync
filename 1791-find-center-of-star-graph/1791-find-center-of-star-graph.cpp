@@ -7,7 +7,7 @@ public:
         mp[it[0]]++;
         mp[it[1]]++;
        }
-       for(auto it:mp){
+       for(auto &it:mp){
         if(it.second==n)return it.first;
        }
        return 0;
