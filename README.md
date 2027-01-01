@@ -262,6 +262,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Vivekpatel1234a/LeetSync/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/Vivekpatel1234a/LeetSync/tree/master/0278-first-bad-version) |
 | [0778-swim-in-rising-water](https://github.com/Vivekpatel1234a/LeetSync/tree/master/0778-swim-in-rising-water) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Vivekpatel1234a/LeetSync/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Vivekpatel1234a/LeetSync/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -909,4 +910,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Vivekpatel1234a/LeetSync/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Vivekpatel1234a/LeetSync/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
